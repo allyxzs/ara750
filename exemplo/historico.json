@@ -1,0 +1,404 @@
+{
+ "execucoes": [
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 640,
+   "quando": "2026-12-01T09:00:00",
+   "erro": "",
+   "ordem": 1
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 380,
+   "quando": "2026-12-01T09:00:00",
+   "erro": "",
+   "ordem": 1
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "passou",
+   "duracao_ms": 4200,
+   "quando": "2026-12-01T09:00:00",
+   "erro": "",
+   "ordem": 1
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 900,
+   "quando": "2026-12-01T09:00:00",
+   "erro": "",
+   "ordem": 1
+  },
+  {
+   "teste": "test_relatorio_mensal",
+   "resultado": "falhou",
+   "duracao_ms": 1500,
+   "quando": "2026-12-01T09:00:00",
+   "erro": "AssertionError: total esperado 1200, veio 0",
+   "ordem": 1
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "passou",
+   "duracao_ms": 3100,
+   "quando": "2026-12-01T09:00:00",
+   "erro": "",
+   "ordem": 1
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 677,
+   "quando": "2026-12-02T09:00:00",
+   "erro": "",
+   "ordem": 2
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 417,
+   "quando": "2026-12-02T09:00:00",
+   "erro": "",
+   "ordem": 2
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "falhou",
+   "duracao_ms": 6837,
+   "quando": "2026-12-02T09:00:00",
+   "erro": "TimeoutError: aguardando confirmação do pix",
+   "ordem": 2
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 937,
+   "quando": "2026-12-02T09:00:00",
+   "erro": "",
+   "ordem": 2
+  },
+  {
+   "teste": "test_relatorio_mensal",
+   "resultado": "falhou",
+   "duracao_ms": 1537,
+   "quando": "2026-12-02T09:00:00",
+   "erro": "AssertionError: total esperado 1200, veio 0",
+   "ordem": 2
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "falhou",
+   "duracao_ms": 3137,
+   "quando": "2026-12-02T09:00:00",
+   "erro": "ConnectionResetError: rede caiu no upload",
+   "ordem": 2
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 714,
+   "quando": "2026-12-03T09:00:00",
+   "erro": "",
+   "ordem": 3
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 454,
+   "quando": "2026-12-03T09:00:00",
+   "erro": "",
+   "ordem": 3
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "passou",
+   "duracao_ms": 4274,
+   "quando": "2026-12-03T09:00:00",
+   "erro": "",
+   "ordem": 3
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "falhou",
+   "duracao_ms": 974,
+   "quando": "2026-12-03T09:00:00",
+   "erro": "AssertionError: sessão de outro teste vazou (estado compartilhado)",
+   "ordem": 3
+  },
+  {
+   "teste": "test_relatorio_mensal",
+   "resultado": "falhou",
+   "duracao_ms": 1574,
+   "quando": "2026-12-03T09:00:00",
+   "erro": "AssertionError: total esperado 1200, veio 0",
+   "ordem": 3
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "falhou",
+   "duracao_ms": 3174,
+   "quando": "2026-12-03T09:00:00",
+   "erro": "ConnectionResetError: rede caiu no upload",
+   "ordem": 3
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "falhou",
+   "duracao_ms": 751,
+   "quando": "2026-12-04T09:00:00",
+   "erro": "AssertionError: resultado muda com seed aleatória",
+   "ordem": 4
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 491,
+   "quando": "2026-12-04T09:00:00",
+   "erro": "",
+   "ordem": 4
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "passou",
+   "duracao_ms": 4311,
+   "quando": "2026-12-04T09:00:00",
+   "erro": "",
+   "ordem": 4
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 1011,
+   "quando": "2026-12-04T09:00:00",
+   "erro": "",
+   "ordem": 4
+  },
+  {
+   "teste": "test_relatorio_mensal",
+   "resultado": "falhou",
+   "duracao_ms": 1611,
+   "quando": "2026-12-04T09:00:00",
+   "erro": "AssertionError: total esperado 1200, veio 0",
+   "ordem": 4
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "passou",
+   "duracao_ms": 3211,
+   "quando": "2026-12-04T09:00:00",
+   "erro": "",
+   "ordem": 4
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 788,
+   "quando": "2026-12-05T09:00:00",
+   "erro": "",
+   "ordem": 5
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 528,
+   "quando": "2026-12-05T09:00:00",
+   "erro": "",
+   "ordem": 5
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "falhou",
+   "duracao_ms": 6948,
+   "quando": "2026-12-05T09:00:00",
+   "erro": "TimeoutError: aguardando confirmação do pix",
+   "ordem": 5
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 1048,
+   "quando": "2026-12-05T09:00:00",
+   "erro": "",
+   "ordem": 5
+  },
+  {
+   "teste": "test_relatorio_mensal",
+   "resultado": "falhou",
+   "duracao_ms": 1648,
+   "quando": "2026-12-05T09:00:00",
+   "erro": "AssertionError: total esperado 1200, veio 0",
+   "ordem": 5
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "passou",
+   "duracao_ms": 3248,
+   "quando": "2026-12-05T09:00:00",
+   "erro": "",
+   "ordem": 5
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 825,
+   "quando": "2026-12-06T09:00:00",
+   "erro": "",
+   "ordem": 6
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 565,
+   "quando": "2026-12-06T09:00:00",
+   "erro": "",
+   "ordem": 6
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "passou",
+   "duracao_ms": 4385,
+   "quando": "2026-12-06T09:00:00",
+   "erro": "",
+   "ordem": 6
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 1085,
+   "quando": "2026-12-06T09:00:00",
+   "erro": "",
+   "ordem": 6
+  },
+  {
+   "teste": "test_relatorio_mensal",
+   "resultado": "falhou",
+   "duracao_ms": 1685,
+   "quando": "2026-12-06T09:00:00",
+   "erro": "AssertionError: total esperado 1200, veio 0",
+   "ordem": 6
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "falhou",
+   "duracao_ms": 3285,
+   "quando": "2026-12-06T09:00:00",
+   "erro": "ConnectionResetError: rede caiu no upload",
+   "ordem": 6
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 862,
+   "quando": "2026-12-07T09:00:00",
+   "erro": "",
+   "ordem": 7
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 602,
+   "quando": "2026-12-07T09:00:00",
+   "erro": "",
+   "ordem": 7
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "falhou",
+   "duracao_ms": 7022,
+   "quando": "2026-12-07T09:00:00",
+   "erro": "TimeoutError: aguardando confirmação do pix",
+   "ordem": 7
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "falhou",
+   "duracao_ms": 1122,
+   "quando": "2026-12-07T09:00:00",
+   "erro": "AssertionError: sessão de outro teste vazou (estado compartilhado)",
+   "ordem": 7
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "passou",
+   "duracao_ms": 3322,
+   "quando": "2026-12-07T09:00:00",
+   "erro": "",
+   "ordem": 7
+  },
+  {
+   "teste": "test_busca_ordenacao",
+   "resultado": "passou",
+   "duracao_ms": 899,
+   "quando": "2026-12-08T09:00:00",
+   "erro": "",
+   "ordem": 8
+  },
+  {
+   "teste": "test_carrinho_total",
+   "resultado": "passou",
+   "duracao_ms": 639,
+   "quando": "2026-12-08T09:00:00",
+   "erro": "",
+   "ordem": 8
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "passou",
+   "duracao_ms": 4459,
+   "quando": "2026-12-08T09:00:00",
+   "erro": "",
+   "ordem": 8
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 1159,
+   "quando": "2026-12-08T09:00:00",
+   "erro": "",
+   "ordem": 8
+  },
+  {
+   "teste": "test_upload_foto",
+   "resultado": "passou",
+   "duracao_ms": 3359,
+   "quando": "2026-12-08T09:00:00",
+   "erro": "",
+   "ordem": 8
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "passou",
+   "duracao_ms": 4496,
+   "quando": "2026-12-09T09:00:00",
+   "erro": "",
+   "ordem": 9
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 1196,
+   "quando": "2026-12-09T09:00:00",
+   "erro": "",
+   "ordem": 9
+  },
+  {
+   "teste": "test_checkout_pix",
+   "resultado": "falhou",
+   "duracao_ms": 7133,
+   "quando": "2026-12-10T09:00:00",
+   "erro": "TimeoutError: aguardando confirmação do pix",
+   "ordem": 10
+  },
+  {
+   "teste": "test_login_sessao",
+   "resultado": "passou",
+   "duracao_ms": 1233,
+   "quando": "2026-12-10T09:00:00",
+   "erro": "",
+   "ordem": 10
+  }
+ ]
+}
